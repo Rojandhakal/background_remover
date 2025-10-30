@@ -1,0 +1,7 @@
+rembg==2.0.59
+pillow==10.4.0
+onnxruntime-gpu==1.23.2
+coloredlogs==15.0.1
+sympy==1.14.0
+humanfriendly==10.0
+pyreadline3==3.5.4
